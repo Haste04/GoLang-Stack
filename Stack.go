@@ -37,7 +37,6 @@ func (s *StackList) Push(data string) {
 }
 
 // Pop removes the top element from the stack
-// Returns true if successful, false if stack was empty
 func (s *StackList) Pop() bool {
 	if s.IsEmpty() {
 		return false
@@ -48,7 +47,6 @@ func (s *StackList) Pop() bool {
 }
 
 // Peek returns the top element without removing it
-// Returns empty string if stack is empty
 func (s *StackList) Peek() string {
 	if s.IsEmpty() {
 		return ""
@@ -76,9 +74,9 @@ func main() {
 	fmt.Println(stack.IsEmpty())
 	fmt.Println()
 
-	stack.Push("Bruh")
-	stack.Push("Nice")
-	stack.Push("Yay")
+	stack.Push("Proglang")
+	stack.Push("Eldroid")
+	stack.Push("Database")
 
 	fmt.Println(stack.GetCount())
 	fmt.Println()
